@@ -455,7 +455,7 @@ export default function ScoringPage({ innings, target, onInningsEnd }) {
       {/* ── Next Batter Modal ── */}
       {showNextBatter && (
         <PlayerSelectModal
-          title="⚠ Wicket! Select Next Batter"
+          title="Wicket! Select Next Batter"
           titleColor={COLORS.red}
           players={availableBatters}
           onSelect={selectNextBatter}
